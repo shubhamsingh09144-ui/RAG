@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+langchain
+langchain-openai
+faiss-cpu
+rank-bm25
+pypdf
+tiktoken
+python-dotenv
+ragas
+pytest
